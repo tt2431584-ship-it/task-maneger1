@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+taskbox.db*
+.env
+.idea/
+.vscode/*
+!.vscode/launch.json
